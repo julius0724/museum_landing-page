@@ -1,4 +1,4 @@
-# Bose Landing Page
+#  National Art Museum of Ukraine (NAMU) Landing Page
 
 [**View Figma Design**](https://www.figma.com/design/cRBCqE06cDrY3s4jX7h3iY/%D0%9D%D0%90%D0%9C%D0%A3--Edit-?node-id=0-1&p=f)
 
